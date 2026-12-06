@@ -1,4 +1,7 @@
 <p align="center">
+<img src="renders/maple_snow.png" alt="Maples in snow" width="90%">
+</p>
+<p align="center">
 <img src="renders/tree.png" alt="Screenshot of tree generated" width="48%">
 <img src="renders/nautilus.png" alt="Screenshot of nautilus generated" width="48%">
 </p>
