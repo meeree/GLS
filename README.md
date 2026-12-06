@@ -1,3 +1,8 @@
+<p align="center">
+<img src="renders/tree.png" alt="Screenshot of tree generated" width="48%">
+<img src="renders/nautilus.png" alt="Screenshot of nautilus generated" width="48%">
+</p>
+
 # Generalized Lindenmayer System (GLS)
 
 GLS is a language for writing L-systems with a focus on supporting very complex and realistic biological simulations amongst other applications. This is done through a series of features built upon the basic L-system structure for much more sophisticated applications contained entirely within the L-system. GLS is still in progress, but below are listed the features already implemented or planned in the near future:
