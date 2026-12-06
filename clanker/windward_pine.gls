@@ -1,0 +1,10 @@
+PRODUCTIONS
+    Pine(seed,dist,radius,lean) := RotZ(lean) Forward(dist,radius) Push RotY(0.65+{1}*0.55) RotZ(0.66+{1}*0.37) Bough(seed*3+1,dist*0.86,radius*0.68,0.13) Pop Push RotY(3.02+{1}*0.72) RotZ(0.83+{1}*0.43) Bough(seed*3+2,dist*0.76,radius*0.63,0.09) Pop Push RotY(4.64+{1}*0.33) RotZ(0.61+{1}*0.27) Bough(seed*3+3,dist*0.66,radius*0.60,0.08) Pop RotY(0.96) Pine(seed+3,dist*0.80,radius*0.73,lean*0.82)
+    Bough(seed,dist,radius,curve) := RotZ(curve) Forward(dist,radius) Push RotY(1.27+{1}*1.13) RotZ(0.59+{1}*0.39) Bough(seed*3+1,dist*0.56,radius*0.61,curve*0.73) Pop Push RotY(3.42+{1}*0.63) RotZ(0.57+{1}*0.32) Bough(seed*3+2,dist*0.48,radius*0.56,curve*0.71) Pop RotY(0.44+{1}*0.26) Bough(seed*3+3,dist*0.74,radius*0.72,curve*0.85)
+    Forward(dist,radius) := Forward(dist,radius)
+    RotY(angle) := RotY(angle)
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Pine(7,1.12,0.105,0.09)

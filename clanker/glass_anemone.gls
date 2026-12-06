@@ -1,0 +1,12 @@
+PRODUCTIONS
+    Flower := Push Fan Pop RotY(2.0943951) Push Fan Pop RotY(2.0943951) Fan
+    Fan := Push RotZ(1.45) Petal(0.43,0.043,0.24) Pop RotY(0.5235988) Push RotZ(1.22) Petal(0.38,0.041,0.23) Pop RotY(0.5235988) Push RotZ(1.53) Petal(0.46,0.043,0.28) Pop RotY(0.5235988) RotZ(1.18) Petal(0.34,0.037,0.24)
+    Petal(step,stroke,bend) := Push RotY(0.72) RotZ(0.81) Vein(step*0.5,stroke*0.53) Pop Push RotY(0-0.72) RotZ(0.81) Vein(step*0.5,stroke*0.53) Pop Forward(step,stroke) RotZ(0-bend) Petal(step*0.87,stroke*0.84,bend*0.89)
+    Vein(step,stroke) := Forward(step,stroke) RotZ(0-0.19) Vein(step*0.60,stroke*0.64)
+    Forward(dist,radius) := Forward(dist,radius)
+    RotY(angle) := RotY(angle)
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Forward(1.50,0.078) Flower

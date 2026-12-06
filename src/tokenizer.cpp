@@ -56,7 +56,11 @@ bool Tokenizer::Tokenize (std::string const& fl_name, std::vector<Token>& tokens
     CHECK(tokens.empty());
 
     std::ifstream fl(fl_name);
-    CHECK(fl);
+    if (!fl)
+    {
+        std::cerr << "Could not open " << fl_name << '\n';
+        return false;
+    }
     
     std::vector<std::vector<std::string>> matches(Token::Type::SPECIAL_COUNT);
     unsigned match_cnt;

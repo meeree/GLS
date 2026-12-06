@@ -1,0 +1,9 @@
+PRODUCTIONS
+    Grow(dist,radius) := Forward(dist,radius) Push RotY(0.28)RotZ(0.52)Grow(dist*0.73,radius*0.66) Pop Push RotY(2.37)RotZ(0.64)Grow(dist*0.66,radius*0.60) Pop Push RotY(4.46)RotZ(0.46)Grow(dist*0.78,radius*0.70) Pop
+    Forward(dist,radius) := Forward(dist,radius)
+    RotY(angle) := RotY(angle)
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Grow(1.05,0.078)

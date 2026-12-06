@@ -1,0 +1,32 @@
+PRODUCTIONS
+    a := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) b
+    b := RotZ(0.20943951) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) c
+    c := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) d
+    d := RotZ(0-0.20943951) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) e
+    e := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) g
+    g := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) Move(1) a Pop Move(1) h
+    h := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) i
+    i := RotZ(0.20943951) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) j
+    j := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) k
+    k := RotZ(0-0.20943951) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) l
+    l := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) RotZ(0.20943951) n Pop Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) t Pop Move(1) m
+    m := Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) y Push RotZ(0-0.20943951) RotZ(0-0.20943951) RotZ(0-0.20943951) Move(1) a Pop Move(1) a
+    n := o Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875)
+    o := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) p
+    p := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Push RotZ(0-0.20943951) s Pop q
+    q := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Push RotZ(0-0.20943951) s Pop r
+    r := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Push RotZ(0-0.20943951) s Pop
+    s := Move(1) Forward(1,0.1875) Move(1) Forward(1,0.1875)
+    t := u Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875)
+    u := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) v
+    v := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Push RotZ(0.20943951) s Pop w
+    w := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Push RotZ(0.20943951) s Pop x
+    x := Move(1) Forward(1,0.1875) Forward(1,0.1875) Forward(1,0.1875) Push RotZ(0.20943951) s Pop
+    y := Forward(1,0.1875) y
+    Forward(dist,radius) := Forward(dist,radius)
+    RotZ(angle) := RotZ(angle)
+    Move(dist) := Move(dist)
+    Push := Push
+    Pop := Pop
+AXIOM
+    a Forward(1,0.1875)

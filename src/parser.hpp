@@ -259,8 +259,6 @@ struct Parser
 
         lsys.num_syms = sym_it - lsys.sym_bufs[0];
 
-        while(tok_it->type == Token::Type::EOL) {++tok_it;} //Pass new lines
-
         return true;
     }
 

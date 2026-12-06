@@ -1,0 +1,10 @@
+PRODUCTIONS
+    Spiral(step,stroke,pitch) := RotX(pitch) Push RotZ(1.31) Chamber(step*2.59,stroke*0.64) Pop Forward(step,stroke) RotX(0-pitch) RotZ(0.275) Spiral(step*1.045,stroke*1.036,pitch*0.90)
+    Chamber(dist,stroke) := Forward(dist*0.40,stroke) RotZ(0.29) Forward(dist*0.34,stroke*0.78) RotZ(0.25) Forward(dist*0.27,stroke*0.59)
+    Forward(dist,radius) := Forward(dist,radius)
+    RotX(angle) := RotX(angle)
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Spiral(0.11,0.022,0.42)

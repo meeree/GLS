@@ -1,0 +1,7 @@
+PRODUCTIONS
+    X := X Forward(1,0.2375) Y Forward(1,0.2375) X RotZ(1.570796327) Forward(1,0.2375) RotZ(1.570796327) Y Forward(1,0.2375) X Forward(1,0.2375) Y RotZ(0-1.570796327) Forward(1,0.2375) RotZ(0-1.570796327) X Forward(1,0.2375) Y Forward(1,0.2375) X
+    Y := Y Forward(1,0.2375) X Forward(1,0.2375) Y RotZ(0-1.570796327) Forward(1,0.2375) RotZ(0-1.570796327) X Forward(1,0.2375) Y Forward(1,0.2375) X RotZ(1.570796327) Forward(1,0.2375) RotZ(1.570796327) Y Forward(1,0.2375) X Forward(1,0.2375) Y
+    Forward(dist,radius) := Forward(dist,radius)
+    RotZ(angle) := RotZ(angle)
+AXIOM
+    X

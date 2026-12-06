@@ -6,3 +6,30 @@ GLS is a language for writing L-systems with a focus on supporting very complex 
 * Hooks into C++ functions written in the format {n} where n is the index of the function pointer in C++ can be used to make far more complicated conditions and varying parameters
 * TODO: GLS can set dependencies amongst symbols of different levels so that when a modification is made to one symbols parameters, all dependent symbols are notified. For example, in a biological simulation, if the branch of a tree dies or increases in some factor, all branches stemming from it should be notified and change accordingly. I have never seen this feature mentioned relating to L-Systems.
 * TODO: Function overloading ?? 
+
+## OpenGL turtle viewer
+
+Run from the repository root.
+
+```sh
+cmake -S . -B build
+cmake --build build
+./build/gls --render turtle.gls
+```
+
+Use the arrow keys to orbit, the scroll wheel to zoom, and Esc to close.
+The viewer draws the final generation after five iterations by default. Pass a
+different count after the filename.
+
+Use `--file` to save the initial view as a PNG and exit. PNG export uses libpng.
+
+```sh
+./build/gls --render paul_bourke/crystal.gls 3 --file crystal.png
+```
+
+`Forward(distance, radius)` draws a rounded branch along the turtle's local Y
+direction. The radius is optional. `Move(distance)` advances without drawing.
+`RotX`, `RotY`, and `RotZ` rotate around local axes in radians. Use `Push` and
+`Pop` to save and restore the turtle's pose when branching. See `turtle.gls`
+for a production and the identity rules that carry its drawing commands through
+later generations.

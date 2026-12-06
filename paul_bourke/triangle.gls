@@ -1,0 +1,5 @@
+PRODUCTIONS
+    Forward(dist,radius) := Forward(dist,radius) RotZ(0-2.094395102) Forward(dist,radius) RotZ(2.094395102) Forward(dist,radius)
+    RotZ(angle) := RotZ(angle)
+AXIOM
+    Forward(1,0.2125) RotZ(2.094395102) Forward(1,0.2125) RotZ(2.094395102) Forward(1,0.2125)

@@ -1,0 +1,7 @@
+PRODUCTIONS
+    Forward(dist,radius) := Forward(dist,radius) Forward(dist,radius) RotZ(0.392699082) Push RotZ(0.392699082) Forward(dist,radius) RotZ(0-0.392699082) Forward(dist,radius) RotZ(0-0.392699082) Forward(dist,radius) Pop RotZ(0-0.392699082) Push RotZ(0-0.392699082) Forward(dist,radius) RotZ(0.392699082) Forward(dist,radius) RotZ(0.392699082) Forward(dist,radius) Pop
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Forward(1,0.1375)

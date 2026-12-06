@@ -1,0 +1,13 @@
+PRODUCTIONS
+    Orbits := Push Band(1.22,0.050) Pop Push RotY(1.0471976) Band(1.16,0.045) Pop Push RotY(2.0943951) Band(1.10,0.041) Pop Push RotX(1.5707963) Band(1.00,0.031) Pop Push RotX(0.56) RotY(0.67) Band(0.77,0.039) Pop RotX(0-0.61) RotY(1.63) Band(0.61,0.034)
+    Band(size,stroke) := RotZ(1.5707963) Move(size) RotZ(1.6580628) Ring(size*0.1743115,stroke)
+    Ring(step,stroke) := Forward(step,stroke) RotZ(0.1745329) Ring(step,stroke)
+    Forward(dist,radius) := Forward(dist,radius)
+    Move(dist) := Move(dist)
+    RotX(angle) := RotX(angle)
+    RotY(angle) := RotY(angle)
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Forward(0.32,0.13) Move(1.14) Orbits

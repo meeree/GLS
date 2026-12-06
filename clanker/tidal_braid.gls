@@ -1,0 +1,11 @@
+PRODUCTIONS
+    Crown := Push Strand(1.17,0.065) Pop RotY(2.0943951) Push Strand(1.17,0.065) Pop RotY(2.0943951) Strand(1.17,0.065)
+    Strand(offset,stroke) := RotZ(1.5707963) Forward(offset,stroke*0.55) RotZ(0-1.5707963) RotY(1.8325957) Coil(stroke)
+    Coil(stroke) := RotZ(1.29) Forward(0.63,stroke) RotZ(0-1.29) RotY(0.5235988) Coil(stroke*0.985)
+    Forward(dist,radius) := Forward(dist,radius)
+    RotY(angle) := RotY(angle)
+    RotZ(angle) := RotZ(angle)
+    Push := Push
+    Pop := Pop
+AXIOM
+    Forward(0.28,0.12) Crown

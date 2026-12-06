@@ -9,6 +9,7 @@
 #include <iostream>
 #include <algorithm>
 #include <string>
+#include <stdexcept>
 #include <math.h>
 #include "lsys_config.hpp"
 #include "defines.hpp"
@@ -19,7 +20,7 @@ union ReturnVal
     float FLOAT;
 };
 
-ReturnVal DefaultReturn () {ReturnVal val; val.BOOL = true; return val;}
+inline ReturnVal DefaultReturn () {ReturnVal val; val.BOOL = true; return val;}
 
 struct SymInfo
 {
@@ -357,27 +358,35 @@ struct LSystem
 
     std::map<int,std::vector<std::string>> sym_names;
 
+    template<typename Visitor>
+    void ForEachSymbol (Visitor visit) const
+    {
+        SymInfo const* symbols = sym_bufs[buf ? 0 : 1];
+        float const* params = param_bufs[buf ? 0 : 1];
+        for (size_t i = 0; i < num_syms; ++i)
+        {
+            visit(sym_names.at(symbols[i].id), params);
+            params += symbols[i].num_params;
+        }
+    }
+
     void PrintCur () const
     {
         std::cout<<num_syms<<" ; ";
-
-        SymInfo* sym_it{buf ? sym_bufs[0] : sym_bufs[1]};
-        float* param_it{buf ? param_bufs[0] : param_bufs[1]};
-        for(size_t i = 0; i < num_syms; ++i)
+        ForEachSymbol([](std::vector<std::string> const& names, float const* params)
         {
-            std::vector<std::string> const& vec{sym_names.at((sym_it++)->id)};
-            std::cout<<vec[0];
-            if(vec.size() > 1)
+            std::cout << names[0];
+            if (names.size() > 1)
             {
-                std::cout<<'(';
-                unsigned i = 1;
-                for(; i < vec.size() - 1; ++i)
+                std::cout << '(';
+                for (size_t i = 1; i < names.size(); ++i)
                 {
-                    std::cout<<vec[i]<<'='<<(*param_it++)<<','; 
+                    if (i > 1) std::cout << ',';
+                    std::cout << names[i] << '=' << params[i - 1];
                 }
-                std::cout<<vec[i]<<'='<<(*param_it++)<<')';
+                std::cout << ')';
             }
-        }
+        });
         std::cout<<std::endl;
     }
 
@@ -414,9 +423,20 @@ struct LSystem
             }
 
             if(prod_it != prods.end())
+            {
+                auto const& output = *static_cast<ProdNode const*>(prod_it->prod_root);
+                if (output.new_syms.size() > static_cast<size_t>(sym_out_buf + SYM_MAX - sym_out_it)
+                    || output.children.size() > static_cast<size_t>(param_out_buf + PARAM_MAX - param_out_it))
+                    throw std::runtime_error("GLS generation exceeds the symbol or parameter capacity. Use fewer iterations.");
                 prod_it->Apply(sym_out_it, param_out_it, sym_in);
-            else 
+            }
+            else
+            {
+                if (sym_out_it == sym_out_buf + SYM_MAX || sym.num_params > param_out_buf + PARAM_MAX - param_out_it)
+                    throw std::runtime_error("GLS generation exceeds the symbol or parameter capacity. Use fewer iterations.");
                 *sym_out_it++ = sym;
+                param_out_it = std::copy(sym_in.params.begin(), sym_in.params.end(), param_out_it);
+            }
 
             ++sym_in_it;
         }

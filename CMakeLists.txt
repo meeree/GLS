@@ -19,6 +19,7 @@ find_package(OpenGL REQUIRED)
 find_package(GLEW REQUIRED)
 find_package(glm REQUIRED)
 find_package(glfw3 REQUIRED)
+find_package(PNG REQUIRED)
 
 include_directories( "${PROJECT_BINARY_DIR}" "src/*.hpp" ${OPENGL_INCLUDE_DIRS} ${GLEW_INCLUDE_DIRS} ${GLM_INCLUDE_DIRS} ${GLFW_INCLUDE_DIRS} )
 
@@ -26,4 +27,5 @@ file ( GLOB GLIB_SOURCE "src/*.cpp" )
  
 # add the  executable
 add_executable (gls ${GLIB_SOURCE})
-target_link_libraries (gls ${OPENGL_LIBRARIES} ${GLEW_LIBRARIES} ${GLM_LIBRARIES} glfw)
+target_sources (gls PRIVATE src/graphics/turtle/renderer.cpp)
+target_link_libraries (gls ${OPENGL_LIBRARIES} ${GLEW_LIBRARIES} ${GLM_LIBRARIES} glfw PNG::PNG)
